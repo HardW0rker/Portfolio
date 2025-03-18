@@ -1,0 +1,54 @@
+@import "../../../../../../../shared/ui/styles/variables";
+@import "../../../../../../../shared/ui/styles/fonts.mixins";
+
+.clasterMarkerSingle {
+  translate: -50% -32px;
+  display: flex;
+  justify-content: center;
+
+  &__popup {
+    position: absolute;
+    bottom: 32px;
+  }
+
+  &__container {
+    height: 28px;
+    width: fit-content;
+    position: relative;
+    z-index: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-wrap: nowrap;
+    padding: 4px 10px;
+    border-radius: 9px;
+    color: $Neutrals-0;
+    background: var(--company-mainColorHex);
+    @include SM-Medium;
+
+    &:hover {
+      -webkit-filter: brightness(90%)
+    }
+
+    & > svg {
+      position: absolute;
+      bottom: -5px;
+    }
+  }
+
+  &__details-content {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+  }
+
+  &__details-content-button {
+    min-width: 20px;
+    min-height: 20px;
+
+    & > svg {
+      width: 10px;
+      height: 10px;
+    }
+  }
+}

@@ -1,0 +1,19 @@
+@import "../../../../../shared/ui/styles/variables";
+@import "../../../../../shared/ui/styles/fonts.mixins";
+@import "../../../../../shared/ui/styles/styles";
+
+.ticked-road {
+  width: 100%;
+
+  &__container {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    padding-left: 28px;
+  }
+
+  &__ticked {
+    display: flex;
+    flex-direction: column;
+  }
+}

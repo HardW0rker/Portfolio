@@ -1,0 +1,14 @@
+.map-hotel-mobile-container {
+  position: relative;
+  &__navigation-bar {
+    position: absolute;
+    padding: 8px 8px 0;
+    display: flex;
+    z-index: 2;
+    justify-content: space-between;
+    width: 100%;
+  }
+  & .map-hotel-container {
+    margin-top: 0;
+  }
+}

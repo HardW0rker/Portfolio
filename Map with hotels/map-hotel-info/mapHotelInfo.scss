@@ -1,0 +1,64 @@
+@import '../../../../../../shared/ui/styles/mixins';
+@import '../../../../../../shared/ui/styles/fonts.mixins';
+@import '../../../../../../shared/ui/styles/variables';
+
+.map-hotel-info {
+  &__container {
+    width: 300px;
+    height: 96px;
+    background-color: $Neutrals-0;
+    padding: 4px 8px 4px 4px;
+    border-radius: 12px;
+    display: flex;
+    gap: 12px;
+  }
+  &__photo-container{
+    position: relative;
+    min-width: 88px;
+    min-height: 88px;
+    background-color: $Neutrals-100;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  &__photo {
+    border-radius: 8px;
+    object-fit: cover;
+  }
+
+  &__text-container {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+  }
+
+  &__title {
+    @include MD-Semibold;
+    color: $Neutrals-900;
+    display: -webkit-box;
+    -webkit-line-clamp: 2; // количество строк
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+
+  &__badges-container {
+    padding-top: 4px;
+    display: flex;
+    justify-content: space-between;
+    gap: 4px;
+    margin-top: auto;
+    margin-bottom: 4px;
+  }
+
+  &__tariffs {
+    display: flex;
+    gap: 4px;
+
+    & > ul {
+      width: 100%;
+      flex-direction: row;
+      font-size: 14px;
+    }
+  }
+}

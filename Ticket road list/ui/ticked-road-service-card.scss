@@ -1,0 +1,143 @@
+@import "../../../../../shared/ui/styles/variables";
+@import "../../../../../shared/ui/styles/fonts.mixins";
+@import "../../../../../shared/ui/styles/styles";
+
+
+.ticked-road-service {
+  position: relative;
+
+  &__line {
+    &-top {
+      position: absolute;
+      width: 1px;
+      left: -18.5px;
+      top: 0;
+      height: 38px;
+      background: $Neutrals-400;
+      z-index: 0;
+    }
+
+    &-bottom {
+      position: absolute;
+      width: 1px;
+      left: -18.5px;
+      top: 26px;
+      bottom: 0;
+      background: $Neutrals-400;
+      z-index: 0;
+    }
+  }
+}
+
+.ticked-road-service-card {
+  margin: 12px 0;
+  display: flex;
+  gap: 12px;
+  position: relative;
+  width: 100%;
+
+  &__pointer {
+    position: absolute;
+    top: 26px;
+    left: -22px;
+    width: 8px;
+    height: 8px;
+    background: $Neutrals-0;
+    border: 1px solid $Neutrals-400;
+    border-radius: 100%;
+    z-index: 1;
+  }
+
+  &__tablet {
+    display: flex;
+    gap: 4px;
+    align-items: center;
+
+    &-icon {
+      height: 15px;
+      width: 16px;
+    }
+
+  }
+
+  &__container {
+    flex: 1 1;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    padding: 12px;
+    background: $Neutrals-0;
+    border-radius: 8px;
+    width: 100%;
+
+    &-col {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    &-conntent {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+  }
+
+  &__header {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+
+    &-title {
+      @include MD-Semibold;
+      color: $Neutrals-900
+    }
+
+    &-number {
+      @include MD-Regular;
+      color: $Neutrals-400
+    }
+  }
+
+  &__direction {
+    > p {
+      @include SM-Regular;
+      color: $Neutrals-500;
+      width: fit-content;
+    }
+  }
+
+  &__row {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+  }
+
+  &__text {
+    @include SM-Regular;
+    color: $Neutrals-500;
+  }
+
+  &__point {
+    width: 4px;
+    height: 4px;
+    background: $Neutrals-500;
+    border-radius: 100%;
+  }
+
+  &__button {
+    height: fit-content;
+    @include SM-Medium;
+    color: $Neutrals-500;
+
+    > svg {
+      width: 18px;
+      height: 18px;
+    }
+  }
+
+}
+
+.rotate-180 {
+  transform: rotate(180deg);
+}
