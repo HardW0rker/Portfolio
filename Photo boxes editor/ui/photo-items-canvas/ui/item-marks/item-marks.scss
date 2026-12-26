@@ -1,0 +1,18 @@
+@use '../../../../../../../../../../shared/ui/styles/variables';
+@use '../../../../../../../../../../shared/ui/styles/fonts.mixins';
+
+.item-marks {
+  &__number {
+    @include fonts.SM-Medium;
+    fill: variables.$Neutrals-0;
+    paint-order: stroke;
+    stroke: variables.$Neutrals-900;
+    stroke-width: 3px;
+  }
+
+  &__handle {
+    fill: variables.$Neutrals-0;
+    stroke: variables.$Yellow-100;
+    stroke-width: 3px;
+  }
+}

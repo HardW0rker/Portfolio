@@ -1,0 +1,27 @@
+@use '../../../../../../../../../../shared/ui/styles/variables';
+
+// The overlay is stretched to the photo, so strokes keep their screen width.
+.item-box {
+  fill: variables.$Primary-Scenaio-default;
+  fill-opacity: 0.08;
+  stroke: variables.$Primary-Scenaio-default;
+  stroke-width: 2px;
+  vector-effect: non-scaling-stroke;
+
+  &_selected {
+    fill: variables.$Yellow-100;
+    fill-opacity: 0.16;
+    stroke: variables.$Yellow-100;
+    stroke-width: 3px;
+  }
+
+  &_checked {
+    fill: variables.$Green-100;
+    fill-opacity: 0.2;
+    stroke: variables.$Green-100;
+  }
+
+  &_locked {
+    stroke-dasharray: 6 4;
+  }
+}
